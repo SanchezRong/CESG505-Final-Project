@@ -406,3 +406,43 @@ The final version will be committed and tagged as:
 ### Additional Dialogs
 
 ![Dialog Sketches](dialog_sketches.png)
+
+## 13. Final Implementation Notes
+
+The integrated dashboard design was implemented.
+
+During implementation, several additional components
+and methods were introduced:
+
+- SiteModel.validate_depth(depth): Validates calculation depths.
+- StressPlotWidget.toolbar: Provides Matplotlib navigation.
+- SummaryDialog.scroll_area: Supports longer soil layer lists.
+- MainWindow.export_plot(): Provides a shared method for
+  PNG and PDF export.
+
+The final application uses the File menu for export functions
+and the View menu for the model summary.
+
+The engineering calculations remain independent of the GUI.
+
+## 14. Verification Example
+
+A three-layer soil profile was used to verify the application.
+
+| Layer | Thickness (m) | Natural Unit Weight | Saturated Unit Weight |
+|---|---:|---:|---:|
+| Sand | 3 | 18 | 20 |
+| Clay | 4 | 17 | 19 |
+| Gravel | 3 | 19 | 21 |
+
+Groundwater table depth: 2.00 m.
+
+| Result | Reference Value | Application Result |
+|---|---:|---:|
+| Total Depth (m) | 10.00 | 10.00 |
+| Total Stress (kPa) | 195.00 | 195.00 |
+| Pore Water Pressure (kPa) | 78.48 | 78.48 |
+| Effective Stress (kPa) | 116.52 | 116.52 |
+
+The application results agree with the reference
+calculations for this example.

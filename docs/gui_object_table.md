@@ -87,6 +87,7 @@ The table contains the following columns:
 | Save file dialog | QFileDialog | Not persistent | Selects export file location |
 | Warning dialog | QMessageBox | Not persistent | Displays invalid input warnings |
 | About dialog | QMessageBox | Not persistent | Displays application information |
+| Scroll area | QScrollArea | scroll_area | Supports scrolling through summary results |
 
 ## 7. Naming Conventions
 

@@ -97,3 +97,68 @@ AI-assisted code and engineering calculations will be reviewed and tested before
 The application results will be compared with independent hand calculations.
 
 Additional AI assistance will be documented during the implementation and debugging process.
+
+## Implementation and Testing Assistance
+
+### 8. Engineering Model Implementation
+
+Request:
+
+Implement the SoilLayer and SiteModel classes, including
+input validation and vertical stress calculations.
+
+Assistance:
+
+ChatGPT generated Python code for managing soil layers,
+groundwater conditions, and calculating total stress,
+pore water pressure, and effective stress.
+
+### 9. Graphical User Interface
+
+Request:
+
+Implement the selected integrated dashboard using PyQt6
+and embedded Matplotlib plots.
+
+Assistance:
+
+ChatGPT generated code for the input widget, layer table,
+plot widget, summary dialog, and main application window.
+
+### 10. Export Features
+
+Request:
+
+Implement PNG, PDF, and Excel export features.
+
+Assistance:
+
+ChatGPT generated file export functions using Matplotlib,
+Pandas, and OpenPyXL.
+
+### 11. Testing and Verification
+
+Request:
+
+Develop unit tests and manual testing procedures for
+different soil profiles and groundwater conditions.
+
+Assistance:
+
+ChatGPT generated 14 unit tests and provided reference
+calculations and manual testing procedures.
+
+The application was run locally, and its results were
+compared with the reference calculations.
+
+### 12. Final Documentation
+
+Request:
+
+Prepare the README and provide instructions for the
+final GitHub commit and submission tag.
+
+Assistance:
+
+ChatGPT generated documentation drafts and Git commands
+for preparing the final project submission.

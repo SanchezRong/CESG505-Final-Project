@@ -30,7 +30,7 @@
 | Git commit, tag, and push | 15 min | Myself |
 | Demonstration video | 30 min | Myself |
 
-Total estimated effort: 9 hours and 15 minutes.
+Total estimated effort: 10 hours and 5 minutes.
 
 ## Development Sequence
 
